@@ -253,6 +253,11 @@
     -webkit-print-color-adjust: exact; print-color-adjust: exact;
   }
   ul.sources li.delayed b { color: #b45309; }
+  /* Тот же оранжевый для столбца просроченного поставщика в таблице. */
+  th.delay-head { background: #fff4e5; border-bottom-color: #f7d9b0; }
+  th.delay-head .c-name { color: #b45309; }
+  td.delayed-col { background: #fffaf3; }
+  td.delayed-col.win { background: #f2fbf6; }
   .delay-note { color: #b45309; font-weight: 600; margin-left: 6px; }
   .caption {
     padding: 10px 16px 12px; font-size: 12px; color: var(--muted);
@@ -459,7 +464,7 @@
     <a class="top-contact" href="mailto:horecakirov@senthy.com">horecakirov@senthy.com</a>
   </div>
   <p class="meta">
-    <b>Собрано: 10.12.2026 09:18</b><span class="dot">·</span>цены в <b>руб/кг</b>
+    <b>Собрано: 10.12.2026 09:24</b><span class="dot">·</span>цены в <b>руб/кг</b>
     <span class="dot">·</span>позиций <b>48</b> из 49
   </p>
 
@@ -495,7 +500,7 @@
     <div class="inner">
       <table>
         <thead>
-          <tr><th>Товар</th><th class="n with-contact"><span class="c-name">Маишев</span><a class="c-phone" href="tel:+79226684225">+7 922 668-42-25</a><a class="c-mail" href="mailto:lara_maisheva@mail.ru">lara_maisheva@mail.ru</a></th><th class="n with-contact"><span class="c-name">Гарай</span><a class="c-phone" href="tel:+79128279697">+7 912 827-96-97</a><a class="c-mail" href="mailto:garayqaxramanov@mail.ru">garayqaxramanov@mail.ru</a></th><th class="n with-contact"><span class="c-name">Фреш</span><a class="c-phone" href="tel:227334">227-334</a><a class="c-mail" href="mailto:vk-frukt@mail.ru">vk-frukt@mail.ru</a></th><th class="n with-contact"><span class="c-name">Байкал</span><a class="c-phone" href="tel:+79823834030">+7 982 383-40-30</a><a class="c-mail" href="mailto:ooobaikal43@mail.ru">ooobaikal43@mail.ru</a></th><th class="n with-contact"><span class="c-name">Север Прод</span><a class="c-phone" href="tel:+79097178658">+7 909 717-86-58</a></th><th class="n">Метро</th><th class="n with-contact"><span class="c-name">swlife.ru</span><span class="c-sub">(сайт)</span></th></tr>
+          <tr><th>Товар</th><th class="n with-contact"><span class="c-name">Маишев</span><a class="c-phone" href="tel:+79226684225">+7 922 668-42-25</a><a class="c-mail" href="mailto:lara_maisheva@mail.ru">lara_maisheva@mail.ru</a></th><th class="n with-contact"><span class="c-name">Гарай</span><a class="c-phone" href="tel:+79128279697">+7 912 827-96-97</a><a class="c-mail" href="mailto:garayqaxramanov@mail.ru">garayqaxramanov@mail.ru</a></th><th class="n with-contact"><span class="c-name">Фреш</span><a class="c-phone" href="tel:227334">227-334</a><a class="c-mail" href="mailto:vk-frukt@mail.ru">vk-frukt@mail.ru</a></th><th class="n with-contact"><span class="c-name">Байкал</span><a class="c-phone" href="tel:+79823834030">+7 982 383-40-30</a><a class="c-mail" href="mailto:ooobaikal43@mail.ru">ooobaikal43@mail.ru</a></th><th class="n with-contact"><span class="c-name">Север Прод</span><a class="c-phone" href="tel:+79097178658">+7 909 717-86-58</a></th><th class="n delay-head">Метро</th><th class="n with-contact"><span class="c-name">swlife.ru</span><span class="c-sub">(сайт)</span></th></tr>
         </thead>
         <tbody>
         <tr><td>Айсберг</td><td class="n has-trend" title="Маишев — история цены
@@ -576,7 +581,7 @@
 06.12.2026: 313,60 ₽/кг
 ──────────────
 За месяц: ▲ 14.0%
-К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 239 ₽/кг
 30.11.2026: 239 ₽/кг
@@ -680,7 +685,7 @@
 10.12.2026: 130 ₽/кг
 ──────────────
 За месяц: ▼ 31.7%
-К прошлому снятию (09.12.2026): = 0.0%">130 <span class="tick">✅</span></td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">130 <span class="tick">✅</span></td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 146 ₽/кг
 30.11.2026: 146 ₽/кг
@@ -791,7 +796,7 @@
 06.12.2026: 291,20 ₽/кг
 ──────────────
 За месяц: ▲ 47.1%
-К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 239 ₽/кг
 30.11.2026: 239 ₽/кг
@@ -889,7 +894,7 @@
 06.12.2026: 159,04 ₽/кг
 ──────────────
 За месяц: = 0.0%
-К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n has-trend" title="swlife.ru — история цены
+К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n delayed-col"><span class="dash">—</span></td><td class="n has-trend" title="swlife.ru — история цены
 ──────────────
 09.12.2026: 185 ₽/кг
 10.12.2026: 185 ₽/кг
@@ -901,7 +906,7 @@
 10.12.2026: 520 ₽/кг
 ──────────────
 За месяц: = 0.0%
-Пока одна точка — динамика появится после следующих прогонов">520 <span class="tick">✅</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td></tr>
+Пока одна точка — динамика появится после следующих прогонов">520 <span class="tick">✅</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n delayed-col"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td></tr>
         <tr><td>Виноград зелёный</td><td class="n"><span class="dash">—</span></td><td class="n win has-trend" title="Гарай — история цены
 ──────────────
 23.11.2026: 250 ₽/кг
@@ -919,7 +924,7 @@
 10.12.2026: 240 ₽/кг
 ──────────────
 За месяц: ▼ 4.0%
-К прошлому снятию (09.12.2026): = 0.0%">240 <span class="tick">✅</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">240 <span class="tick">✅</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 419 ₽/кг
 30.11.2026: 419 ₽/кг
@@ -969,7 +974,7 @@
 06.12.2026: 414,40 ₽/кг
 ──────────────
 За месяц: ▲ 7.6%
-К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n has-trend" title="swlife.ru — история цены
+К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n delayed-col"><span class="dash">—</span></td><td class="n has-trend" title="swlife.ru — история цены
 ──────────────
 23.11.2026: 346,50 ₽/кг
 25.11.2026: 346,50 ₽/кг
@@ -1013,7 +1018,7 @@
 10.12.2026: 315 ₽/кг
 ──────────────
 За месяц: ▼ 18.2%
-К прошлому снятию (09.12.2026): = 0.0%">315</td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td></tr>
+К прошлому снятию (09.12.2026): = 0.0%">315</td><td class="n delayed-col"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td></tr>
         <tr><td>Виноград красный</td><td class="n"><span class="dash">—</span></td><td class="n win has-trend" title="Гарай — история цены
 ──────────────
 23.11.2026: 150 ₽/кг
@@ -1079,7 +1084,7 @@
 10.12.2026: 190 ₽/кг
 ──────────────
 За месяц: ▼ 0.7%
-К прошлому снятию (09.12.2026): = 0.0%">190</td><td class="n"><span class="dash">—</span></td><td class="n has-trend" title="swlife.ru — история цены
+К прошлому снятию (09.12.2026): = 0.0%">190</td><td class="n delayed-col"><span class="dash">—</span></td><td class="n has-trend" title="swlife.ru — история цены
 ──────────────
 30.11.2026: 490 ₽/кг
 01.12.2026: 490 ₽/кг
@@ -1134,7 +1139,7 @@
 02.12.2026: 220 ₽/кг
 ──────────────
 За месяц: = 0.0%
-К прошлому снятию (01.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (01.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 319 ₽/кг
 30.11.2026: 319 ₽/кг
@@ -1190,7 +1195,7 @@
 10.12.2026: 2 200 ₽/кг
 ──────────────
 За месяц: = 0.0%
-К прошлому снятию (09.12.2026): = 0.0%">2 200</td><td class="n"><span class="dash">—</span></td><td class="n win has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">2 200</td><td class="n"><span class="dash">—</span></td><td class="n win delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 2 120 ₽/кг
 30.11.2026: 2 120 ₽/кг
@@ -1298,7 +1303,7 @@
 06.12.2026: 280 ₽/кг
 ──────────────
 За месяц: ▲ 1.8%
-К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n win has-trend" title="Метро — история цены
+К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n win delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 199 ₽/кг
 30.11.2026: 199 ₽/кг
@@ -1413,7 +1418,7 @@
 10.12.2026: 180 ₽/кг
 ──────────────
 За месяц: ▼ 13.4%
-К прошлому снятию (09.12.2026): = 0.0%">180</td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">180</td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 230 ₽/кг
 30.11.2026: 230 ₽/кг
@@ -1524,7 +1529,7 @@
 06.12.2026: 288,96 ₽/кг
 ──────────────
 За месяц: ▲ 1.8%
-К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 299 ₽/кг
 30.11.2026: 299 ₽/кг
@@ -1630,7 +1635,7 @@
 06.12.2026: 370,72 ₽/кг
 ──────────────
 За месяц: = 0.0%
-К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 419 ₽/кг
 30.11.2026: 419 ₽/кг
@@ -1731,7 +1736,7 @@
 06.12.2026: 380,80 ₽/кг
 ──────────────
 За месяц: ▲ 50.5%
-К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n win has-trend" title="Метро — история цены
+К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n win delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 299 ₽/кг
 30.11.2026: 299 ₽/кг
@@ -1833,7 +1838,7 @@
 10.12.2026: 30 ₽/кг
 ──────────────
 За месяц: ▼ 0.3%
-К прошлому снятию (09.12.2026): = 0.0%">30</td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">30</td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 40 ₽/кг
 30.11.2026: 40 ₽/кг
@@ -1948,7 +1953,7 @@
 10.12.2026: 29 ₽/кг
 ──────────────
 За месяц: ▼ 4.9%
-К прошлому снятию (09.12.2026): = 0.0%">29</td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">29</td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 39 ₽/кг
 30.11.2026: 39 ₽/кг
@@ -2015,7 +2020,7 @@
 10.12.2026: 140 ₽/кг
 ──────────────
 За месяц: = 0.0%
-К прошлому снятию (09.12.2026): = 0.0%">140</td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n has-trend" title="swlife.ru — история цены
+К прошлому снятию (09.12.2026): = 0.0%">140</td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n delayed-col"><span class="dash">—</span></td><td class="n has-trend" title="swlife.ru — история цены
 ──────────────
 23.11.2026: 204 ₽/кг
 25.11.2026: 204 ₽/кг
@@ -2115,7 +2120,7 @@
 10.12.2026: 170 ₽/кг
 ──────────────
 За месяц: ▲ 12.8%
-К прошлому снятию (09.12.2026): = 0.0%">170</td><td class="n win has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">170</td><td class="n win delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 159 ₽/кг
 30.11.2026: 159 ₽/кг
@@ -2181,7 +2186,7 @@
 10.12.2026: 500 ₽/кг
 ──────────────
 За месяц: = 0.0%
-К прошлому снятию (09.12.2026): = 0.0%">500 <span class="tick">✅</span></td><td class="n"><span class="dash">—</span></td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">500 <span class="tick">✅</span></td><td class="n"><span class="dash">—</span></td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 756 ₽/кг
 30.11.2026: 756 ₽/кг
@@ -2236,7 +2241,7 @@
 10.12.2026: 2 300 ₽/кг
 ──────────────
 За месяц: = 0.0%
-К прошлому снятию (09.12.2026): = 0.0%">2 300 <span class="tick">✅</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n has-trend" title="swlife.ru — история цены
+К прошлому снятию (09.12.2026): = 0.0%">2 300 <span class="tick">✅</span></td><td class="n"><span class="dash">—</span></td><td class="n delayed-col"><span class="dash">—</span></td><td class="n has-trend" title="swlife.ru — история цены
 ──────────────
 23.11.2026: 3 440 ₽/кг
 25.11.2026: 3 440 ₽/кг
@@ -2291,7 +2296,7 @@
 06.12.2026: 971,04 ₽/кг
 ──────────────
 За месяц: = 0.0%
-К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n has-trend" title="swlife.ru — история цены
+К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n delayed-col"><span class="dash">—</span></td><td class="n has-trend" title="swlife.ru — история цены
 ──────────────
 09.12.2026: 1 019 ₽/кг
 10.12.2026: 1 019 ₽/кг
@@ -2380,7 +2385,7 @@
 10.12.2026: 210 ₽/кг
 ──────────────
 За месяц: ▼ 0.6%
-К прошлому снятию (09.12.2026): = 0.0%">210</td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">210</td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 169 ₽/кг
 30.11.2026: 169 ₽/кг
@@ -2463,7 +2468,7 @@
 10.12.2026: 260 ₽/кг
 ──────────────
 За месяц: ▼ 13.3%
-К прошлому снятию (09.12.2026): = 0.0%">260 <span class="tick">✅</span></td><td class="n"><span class="dash">—</span></td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">260 <span class="tick">✅</span></td><td class="n"><span class="dash">—</span></td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 596 ₽/кг
 30.11.2026: 596 ₽/кг
@@ -2578,7 +2583,7 @@
 10.12.2026: 44 ₽/кг
 ──────────────
 За месяц: ▲ 5.3%
-К прошлому снятию (09.12.2026): = 0.0%">44</td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">44</td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 49 ₽/кг
 30.11.2026: 49 ₽/кг
@@ -2611,7 +2616,7 @@
 ──────────────
 За месяц: ▲ 24.5%
 К прошлому снятию (09.12.2026): = 0.0%">61</td></tr>
-        <tr><td>Малина</td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n win has-trend" title="Метро — история цены
+        <tr><td>Малина</td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n win delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 4 792 ₽/кг
 30.11.2026: 4 792 ₽/кг
@@ -2709,7 +2714,7 @@
 10.12.2026: 240 ₽/кг
 ──────────────
 За месяц: ▼ 22.1%
-К прошлому снятию (09.12.2026): = 0.0%">240</td><td class="n win has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">240</td><td class="n win delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 119 ₽/кг
 30.11.2026: 119 ₽/кг
@@ -2821,7 +2826,7 @@
 10.12.2026: 29 ₽/кг
 ──────────────
 За месяц: ▲ 3.6%
-К прошлому снятию (09.12.2026): = 0.0%">29</td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">29</td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 41 ₽/кг
 30.11.2026: 41 ₽/кг
@@ -2888,7 +2893,7 @@
 10.12.2026: 70 ₽/кг
 ──────────────
 За месяц: = 0.0%
-К прошлому снятию (09.12.2026): = 0.0%">70</td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n win has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">70</td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n win delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 50 ₽/кг
 30.11.2026: 50 ₽/кг
@@ -2985,7 +2990,7 @@
 10.12.2026: 315 ₽/кг
 ──────────────
 За месяц: ▲ 30.2%
-К прошлому снятию (09.12.2026): = 0.0%">315</td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">315</td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 279 ₽/кг
 30.11.2026: 279 ₽/кг
@@ -3085,7 +3090,7 @@
 06.12.2026: 246,40 ₽/кг
 ──────────────
 За месяц: ▼ 17.0%
-К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 199 ₽/кг
 30.11.2026: 199 ₽/кг
@@ -3174,7 +3179,7 @@
 10.12.2026: 280 ₽/кг
 ──────────────
 За месяц: ▼ 9.7%
-К прошлому снятию (09.12.2026): = 0.0%">280 <span class="tick">✅</span></td><td class="n"><span class="dash">—</span></td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">280 <span class="tick">✅</span></td><td class="n"><span class="dash">—</span></td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 596 ₽/кг
 30.11.2026: 596 ₽/кг
@@ -3289,7 +3294,7 @@
 10.12.2026: 150 ₽/кг
 ──────────────
 За месяц: ▼ 19.8%
-К прошлому снятию (09.12.2026): = 0.0%">150</td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">150</td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 199 ₽/кг
 30.11.2026: 199 ₽/кг
@@ -3384,7 +3389,7 @@
 10.12.2026: 190 ₽/кг
 ──────────────
 За месяц: ▲ 8.0%
-К прошлому снятию (09.12.2026): = 0.0%">190</td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">190</td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 238 ₽/кг
 30.11.2026: 238 ₽/кг
@@ -3424,7 +3429,7 @@
 10.12.2026: 1 400 ₽/кг
 ──────────────
 За месяц: = 0.0%
-К прошлому снятию (09.12.2026): = 0.0%">1 400</td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n has-trend" title="swlife.ru — история цены
+К прошлому снятию (09.12.2026): = 0.0%">1 400</td><td class="n"><span class="dash">—</span></td><td class="n delayed-col"><span class="dash">—</span></td><td class="n has-trend" title="swlife.ru — история цены
 ──────────────
 09.12.2026: 975 ₽/кг
 10.12.2026: 975 ₽/кг
@@ -3513,7 +3518,7 @@
 10.12.2026: 30 ₽/кг
 ──────────────
 За месяц: ▲ 9.1%
-К прошлому снятию (09.12.2026): = 0.0%">30 <span class="tick">✅</span></td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">30 <span class="tick">✅</span></td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 37 ₽/кг
 30.11.2026: 37 ₽/кг
@@ -3579,7 +3584,7 @@
 10.12.2026: 450 ₽/кг
 ──────────────
 За месяц: = 0.0%
-К прошлому снятию (09.12.2026): = 0.0%">450</td><td class="n"><span class="dash">—</span></td><td class="n win has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">450</td><td class="n"><span class="dash">—</span></td><td class="n win delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 239 ₽/кг
 30.11.2026: 239 ₽/кг
@@ -3662,7 +3667,7 @@
 10.12.2026: 265 ₽/кг
 ──────────────
 За месяц: ▲ 8.2%
-К прошлому снятию (09.12.2026): = 0.0%">265</td><td class="n"><span class="dash">—</span></td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">265</td><td class="n"><span class="dash">—</span></td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 219 ₽/кг
 30.11.2026: 219 ₽/кг
@@ -3712,7 +3717,7 @@
 10.12.2026: 75 ₽/кг
 ──────────────
 За месяц: ▼ 6.2%
-К прошлому снятию (09.12.2026): = 0.0%">75</td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n win has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">75</td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n win delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 60 ₽/кг
 30.11.2026: 60 ₽/кг
@@ -3817,7 +3822,7 @@
 10.12.2026: 50 ₽/кг
 ──────────────
 За месяц: ▲ 5.7%
-К прошлому снятию (09.12.2026): = 0.0%">50 <span class="tick">✅</span></td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">50 <span class="tick">✅</span></td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 79 ₽/кг
 30.11.2026: 79 ₽/кг
@@ -3900,7 +3905,7 @@
 10.12.2026: 280 ₽/кг
 ──────────────
 За месяц: ▼ 9.7%
-К прошлому снятию (09.12.2026): = 0.0%">280 <span class="tick">✅</span></td><td class="n"><span class="dash">—</span></td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">280 <span class="tick">✅</span></td><td class="n"><span class="dash">—</span></td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 596 ₽/кг
 30.11.2026: 596 ₽/кг
@@ -3939,7 +3944,7 @@
 10.12.2026: 350 ₽/кг
 ──────────────
 За месяц: = 0.0%
-К прошлому снятию (09.12.2026): = 0.0%">350 <span class="tick">✅</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td></tr>
+К прошлому снятию (09.12.2026): = 0.0%">350 <span class="tick">✅</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n delayed-col"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td></tr>
         <tr><td>Черри</td><td class="n has-trend" title="Маишев — история цены
 ──────────────
 23.11.2026: 350 ₽/кг
@@ -4007,7 +4012,7 @@
 10.12.2026: 400 ₽/кг
 ──────────────
 За месяц: ▼ 11.1%
-К прошлому снятию (09.12.2026): = 0.0%">400</td><td class="n"><span class="dash">—</span></td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">400</td><td class="n"><span class="dash">—</span></td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 716 ₽/кг
 30.11.2026: 716 ₽/кг
@@ -4045,7 +4050,7 @@
 06.10.2026: 230 ₽/кг
 ──────────────
 За месяц: = 0.0%
-Пока одна точка — динамика появится после следующих прогонов"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td></tr>
+Пока одна точка — динамика появится после следующих прогонов"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td><td class="n delayed-col"><span class="dash">—</span></td><td class="n"><span class="dash">—</span></td></tr>
         <tr><td>Чеснок</td><td class="n has-trend" title="Маишев — история цены
 ──────────────
 23.11.2026: 275 ₽/кг
@@ -4128,7 +4133,7 @@
 10.12.2026: 250 ₽/кг
 ──────────────
 За месяц: ▲ 8.2%
-К прошлому снятию (09.12.2026): = 0.0%">250</td><td class="n win has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">250</td><td class="n win delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 299 ₽/кг
 30.11.2026: 299 ₽/кг
@@ -4228,7 +4233,7 @@
 06.12.2026: 359,52 ₽/кг
 ──────────────
 За месяц: ▲ 1.8%
-К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n win has-trend" title="Метро — история цены
+К прошлому снятию (04.12.2026): = 0.0%"><span class="dash">—</span></td><td class="n win delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 219 ₽/кг
 30.11.2026: 219 ₽/кг
@@ -4311,7 +4316,7 @@
 10.12.2026: 180 ₽/кг
 ──────────────
 За месяц: = 0.0%
-К прошлому снятию (09.12.2026): = 0.0%">180</td><td class="n"><span class="dash">—</span></td><td class="n win has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">180</td><td class="n"><span class="dash">—</span></td><td class="n win delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 109 ₽/кг
 30.11.2026: 109 ₽/кг
@@ -4426,7 +4431,7 @@
 10.12.2026: 100 ₽/кг
 ──────────────
 За месяц: ▼ 10.0%
-К прошлому снятию (09.12.2026): = 0.0%">100</td><td class="n has-trend" title="Метро — история цены
+К прошлому снятию (09.12.2026): = 0.0%">100</td><td class="n delayed-col has-trend" title="Метро — история цены
 ──────────────
 26.11.2026: 89 ₽/кг
 30.11.2026: 89 ₽/кг
@@ -4461,7 +4466,7 @@
 К прошлому снятию (09.12.2026): = 0.0%">182</td></tr>
         </tbody>
         <tfoot>
-          <tr><th>Товар</th><th class="n with-contact"><span class="c-name">Маишев</span><a class="c-phone" href="tel:+79226684225">+7 922 668-42-25</a><a class="c-mail" href="mailto:lara_maisheva@mail.ru">lara_maisheva@mail.ru</a></th><th class="n with-contact"><span class="c-name">Гарай</span><a class="c-phone" href="tel:+79128279697">+7 912 827-96-97</a><a class="c-mail" href="mailto:garayqaxramanov@mail.ru">garayqaxramanov@mail.ru</a></th><th class="n with-contact"><span class="c-name">Фреш</span><a class="c-phone" href="tel:227334">227-334</a><a class="c-mail" href="mailto:vk-frukt@mail.ru">vk-frukt@mail.ru</a></th><th class="n with-contact"><span class="c-name">Байкал</span><a class="c-phone" href="tel:+79823834030">+7 982 383-40-30</a><a class="c-mail" href="mailto:ooobaikal43@mail.ru">ooobaikal43@mail.ru</a></th><th class="n with-contact"><span class="c-name">Север Прод</span><a class="c-phone" href="tel:+79097178658">+7 909 717-86-58</a></th><th class="n">Метро</th><th class="n with-contact"><span class="c-name">swlife.ru</span><span class="c-sub">(сайт)</span></th></tr>
+          <tr><th>Товар</th><th class="n with-contact"><span class="c-name">Маишев</span><a class="c-phone" href="tel:+79226684225">+7 922 668-42-25</a><a class="c-mail" href="mailto:lara_maisheva@mail.ru">lara_maisheva@mail.ru</a></th><th class="n with-contact"><span class="c-name">Гарай</span><a class="c-phone" href="tel:+79128279697">+7 912 827-96-97</a><a class="c-mail" href="mailto:garayqaxramanov@mail.ru">garayqaxramanov@mail.ru</a></th><th class="n with-contact"><span class="c-name">Фреш</span><a class="c-phone" href="tel:227334">227-334</a><a class="c-mail" href="mailto:vk-frukt@mail.ru">vk-frukt@mail.ru</a></th><th class="n with-contact"><span class="c-name">Байкал</span><a class="c-phone" href="tel:+79823834030">+7 982 383-40-30</a><a class="c-mail" href="mailto:ooobaikal43@mail.ru">ooobaikal43@mail.ru</a></th><th class="n with-contact"><span class="c-name">Север Прод</span><a class="c-phone" href="tel:+79097178658">+7 909 717-86-58</a></th><th class="n delay-head">Метро</th><th class="n with-contact"><span class="c-name">swlife.ru</span><span class="c-sub">(сайт)</span></th></tr>
         </tfoot>
       </table>
     </div>
@@ -4667,7 +4672,7 @@
   "use strict";
 
   // Excel вшит в base64: кнопка работает, даже если соседний файл недоступен.
-  var XLSX_BASE64 = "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";
+  var XLSX_BASE64 = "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";
   // Имя файла: «бланк horecakirov 081226.xlsx», где 081226 — дата сборки
   // отчёта. Считается при сборке, поэтому файл всегда подписан тем срезом,
   // из которого он сделан.
